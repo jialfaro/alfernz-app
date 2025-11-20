@@ -1,0 +1,1848 @@
+@if (language() === 'es') {
+<header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="/" class="logo d-flex align-items-center me-auto me-lg-0">
+        <span class="logo-mark">
+          <img src="assets/img/logos/Logo1.png" alt="ALFERNZ logo">
+        </span>
+        <span class="logo-copy">
+          <strong>ALFERNZ</strong>
+          <small>Estrategia en la nube</small>
+        </span>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Inicio<br></a></li>
+          <li><a href="#about">Acerca de</a></li>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#portfolio">Portafolio</a></li>
+          <li><a href="#team">Equipo</a></li>
+          <li><a href="#contact">Contacto</a></li>
+          <li class="dropdown"><a href="#"><span> <main>Menu</main></span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#">Menu 1</a></li>
+              <li class="dropdown"><a href="#"><span>Opciones</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="#">Opcion 1</a></li>
+                  <li><a href="#">Opcion 2</a></li>
+                  <li><a href="#">Opcion 3</a></li>
+                  <li><a href="#">Opcion 4</a></li>
+                  <li><a href="#">Opcion 5</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Menu 2</a></li>
+              <li><a href="#">Menu 3</a></li>
+              <li><a href="#">Menu 4</a></li>
+            </ul>
+          </li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <div class="language-switch">
+        <button type="button" [class.active]="language() === 'es'" (click)="setLanguage('es')">ES</button>
+        <span>/</span>
+        <button type="button" [class.active]="language() === 'en'" (click)="setLanguage('en')">EN</button>
+      </div>
+
+      <a class="btn-getstarted" href="#about">Empezar</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in">
+
+      <div class="container">
+
+        <div class="row justify-content-center text-center" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-xl-8 col-lg-9">
+            <p class="text-uppercase small mb-2 fw-semibold text-white-50">ALFERNZ · Estrategia en la nube</p>
+            <h2>Arquitectura Cloud Inteligente para empresas de alto crecimiento<span>.</span></h2>
+            <p>Creamos planes de adopción cloud que combinan gobierno, observabilidad y automatización FinOps. Integramos AWS, Azure y Google Cloud para que TI entregue valor al negocio en semanas, no en meses.</p>
+            <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-4">
+              <a class="btn btn-primary px-4" href="#contact">Agendar una llamada</a>
+              <a class="btn btn-outline-light px-4" href="#services">Ver servicios</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="row gy-4 mt-5 justify-content-center" data-aos="fade-up" data-aos-delay="200">
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="icon-box">
+              <i class="bi bi-binoculars"></i>
+              <h3><a href="">Evaluación &amp; Roadmap Cloud</a></h3>
+              <p class="mb-0">Assessment técnico/financiero en 2 semanas para priorizar quick wins.</p>
+            </div>
+          </div>
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="icon-box">
+              <i class="bi bi-bullseye"></i>
+              <h3><a href="">Migración guiada</a></h3>
+              <p class="mb-0">Fábrica de migración con landing zones y automatización CI/CD.</p>
+            </div>
+          </div>
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="500">
+            <div class="icon-box">
+              <i class="bi bi-fullscreen-exit"></i>
+              <h3><a href="">Arquitectura &amp; Optimización</a></h3>
+              <p class="mb-0">Blueprints resilientes, observabilidad unificada y prácticas FinOps.</p>
+            </div>
+          </div>
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="600">
+            <div class="icon-box">
+              <i class="bi bi-card-list"></i>
+              <h3><a href="">Seguridad &amp; Cumplimiento</a></h3>
+              <p class="mb-0">Zero Trust, posture management y cumplimiento regulatorio.</p>
+            </div>
+          </div>
+          <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="700">
+            <div class="icon-box">
+              <i class="bi bi-gem"></i>
+              <h3><a href="">Operación continua</a></h3>
+              <p class="mb-0">SRE 24/7, mejora de costos y squads especializados bajo demanda.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Acerca de</h2>
+          <p>Acerca de ALFERNZ</p>
+        </div><!-- End Section Title -->
+        <div class="row gy-4">
+          <div class="col-lg-6 order-1 order-lg-2">
+            <img src="assets/img/about.jpg" class="img-fluid" alt="">
+          </div>
+          <div class="col-lg-6 order-2 order-lg-1 content">
+            <p class="fst-italic">
+              En ALFERNZ combinamos estrategia, ingeniería y gestión del cambio para que los equipos adopten la nube con confianza. Diseñamos arquitecturas multi-cloud, automatizamos el despliegue de plataformas críticas y transferimos conocimiento para que tu operación quede lista desde el día uno.
+            </p>
+            <ul class="list-unstyled">
+              <li><i class="bi bi-check2-all"></i> <span><b>Nuestra misión:</b><br>Impulsar modelos de negocio más ágiles mediante plataformas cloud seguras, observables y medibles.</span></li>
+              <li><i class="bi bi-check2-all"></i> <span><b>Nuestra visión:</b><br>Ser el socio de referencia para empresas latinoamericanas que buscan escalar digitalmente sin improvisar.</span></li>
+              <li>
+                <i class="bi bi-check2-all"></i> 
+                <span><b>¿Por qué ALFERNZ?</b><br>
+                  <ul class="ps-3">
+                      <li><i class="bi bi-cloud-check"></i>Más de 10 años entregando programas de migración y modernización en banca, seguros, retail y sector público.</li>
+                      <li><i class="bi bi-cloud-check"></i>Certificaciones oficiales en AWS, Azure y GCP, además de alianzas con Datadog, HashiCorp y MongoDB.</li>
+                      <li><i class="bi bi-cloud-check"></i>Modelos de trabajo co-creados con tus equipos: talleres ejecutivos, squads híbridos y centros de excelencia.</li>
+                      <li><i class="bi bi-cloud-check"></i>Servicio integral: descubrimiento, diseño, implementación, operación SRE y optimización FinOps.</li>
+                  </ul>
+                </span>
+              </li>
+              <li><i class="bi bi-check2-all"></i> <span><b>Impacto comprobado:</b><br>Disponibilidad +99.95 %, reducción de costos operativos hasta 32 % y más de 2.5 millones de usuarios finales servidos por las plataformas que operamos.</span></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper" data-swiper-config='{
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 2,
+                  "spaceBetween": 40
+                },
+                "480": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 60
+                },
+                "640": {
+                  "slidesPerView": 4,
+                  "spaceBetween": 80
+                },
+                "992": {
+                  "slidesPerView": 6,
+                  "spaceBetween": 120
+                }
+              }
+            }'>
+          <div class="swiper-wrapper align-items-center">
+            <div class="swiper-slide"><img src="assets/img/clients/client-1.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-2.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-3.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-4.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-5.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-6.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-7.png" class="img-fluid" alt=""></div>
+            <div class="swiper-slide"><img src="assets/img/clients/client-8.png" class="img-fluid" alt=""></div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Clients Section -->
+
+    <!-- Features Section -->
+    <section id="features" class="features section">
+
+      <div class="container">
+
+        <div class="row gy-4">
+          <div class="features-image col-lg-6" data-aos="fade-up" data-aos-delay="100"><img src="assets/img/features-bg.jpg" alt=""></div>
+          <div class="col-lg-6">
+
+            <div class="features-item d-flex ps-0 ps-lg-3 pt-4 pt-lg-0" data-aos="fade-up" data-aos-delay="200">
+              <i class="bi bi-diagram-3 flex-shrink-0"></i>
+              <div>
+                <h4>Landing zones listas para auditar</h4>
+                <p>Diseñamos fundaciones multi-cuenta con políticas, redes y servicios compartidos codificados en Terraform para acelerar cada despliegue.</p>
+              </div>
+            </div><!-- End Features Item-->
+
+            <div class="features-item d-flex mt-5 ps-0 ps-lg-3" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-graph-up-arrow flex-shrink-0"></i>
+              <div>
+                <h4>FinOps y observabilidad desde el día uno</h4>
+                <p>Implementamos tableros de costos, alertas de desviaciones y prácticas de tagging/chargeback para mantener la inversión bajo control.</p>
+              </div>
+            </div><!-- End Features Item-->
+
+            <div class="features-item d-flex mt-5 ps-0 ps-lg-3" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-shield-check flex-shrink-0"></i>
+              <div>
+                <h4>Gobierno y seguridad continua</h4>
+                <p>Guardrails automáticos, revisión de arquitectura y simulacros de incidentes para cumplir con PCI DSS, HIPAA, ISO 27001 u organismos locales.</p>
+              </div>
+            </div><!-- End Features Item-->
+
+            <div class="features-item d-flex mt-5 ps-0 ps-lg-3" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-people flex-shrink-0"></i>
+              <div>
+                <h4>Adopción centrada en las personas</h4>
+                <p>Capacitaciones prácticas, playbooks y acompañamiento de change management para que tu equipo domine la operación en menos de 90 días.</p>
+              </div>
+            </div><!-- End Features Item-->
+
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Features Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Servicios</h2>
+        <p>Soluciones end-to-end para planear, construir y operar tu plataforma cloud.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-bezier2"></i>
+              </div>
+              <h3>Arquitectura &amp; Roadmap Cloud</h3>
+              <p>Workshops con negocio y TI para definir casos de uso, dependencias y un plan de adopción priorizado por impacto/viabilidad.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-cloud-arrow-up"></i>
+              </div>
+              <h3>Migración y Modernización</h3>
+              <p>Evaluamos workloads, automatizamos pipelines IaC y ejecutamos migraciones lift &amp; shift, refactorización o contenedores.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-headset"></i>
+              </div>
+              <h3>Cloud Ops 24/7</h3>
+              <p>Operación gestionada con squads SRE, monitoreo unificado, runbooks automatizados y respuesta a incidentes en minutos.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-diagram-3"></i>
+              </div>
+              <h3>Plataformas de datos &amp; IA</h3>
+              <p>Construimos lagos de datos, mallas y feature stores listos para analítica avanzada, modelos de ML y automatización MLOps.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-cash-coin"></i>
+              </div>
+              <h3>FinOps &amp; Cost Management</h3>
+              <p>Gobernanza financiera, compromisos RIs/Savings Plans, optimización automática y capacitación de equipos financieros.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="bi bi-shield-lock"></i>
+              </div>
+              <h3>Seguridad &amp; Cumplimiento</h3>
+              <p>Evaluaciones de posture, automatización de controles, respuesta a amenazas y soporte en auditorías regulatorias.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section dark-background">
+
+      <img src="assets/img/cta-bg.jpg" alt="">
+
+      <div class="container">
+        <div class="row justify-content-center" data-aos="zoom-in" data-aos-delay="100">
+          <div class="col-xl-10">
+            <div class="text-center">
+              <h3>Agenda un Cloud Discovery gratuito</h3>
+              <p>En 45 minutos revisamos el estado actual de tu plataforma, identificamos brechas tecnológicas y te compartimos un playbook con los próximos pasos recomendados.</p>
+              <a class="cta-btn" href="#contact">Quiero hablar con un experto</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Call To Action Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Portafolio</h2>
+        <p>Caso reales de modernización, automatización y experiencias digitales construidas con nuestros clientes.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">Todos</li>
+            <li data-filter=".filter-app">Aplicaciones</li>
+            <li data-filter=".filter-product">Productos</li>
+            <li data-filter=".filter-branding">Branding</li>
+          </ul><!-- End Portfolio Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Vecino Digital Miraflores">
+              <div class="portfolio-info">
+                <h4>Vecino Digital Miraflores</h4>
+                <p>App ciudadana para programar recojo de residuos, pagar tributos y recibir alertas municipales.</p>
+                <a href="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80" title="Vecino Digital Miraflores" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://www.miraflores.gob.pe/vecino-digital" target="_blank" rel="noopener" title="Más detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Kioskos SUNAT Express">
+              <div class="portfolio-info">
+                <h4>Kioskos SUNAT Express</h4>
+                <p>Terminales autoservicio para emitir RUC y constancias en mercados populares de Lima y Callao.</p>
+                <a href="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" title="Kioskos SUNAT Express" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://www.gob.pe/sunat" target="_blank" rel="noopener" title="Más detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Marca Cusco 365">
+              <div class="portfolio-info">
+                <h4>Marca Cusco 365</h4>
+                <p>Sistema visual para la Dirección Regional de Turismo enfocado en atraer visitantes todo el año.</p>
+                <a href="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" title="Marca Cusco 365" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://www.peru.travel/es/destinos/cusco" target="_blank" rel="noopener" title="Más detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="ATU Rutas Seguras">
+              <div class="portfolio-info">
+                <h4>ATU Rutas Seguras</h4>
+                <p>Aplicación que muestra ocupación, rutas integradas y pagos sin contacto para el transporte limeño.</p>
+                <a href="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1200&q=80" title="ATU Rutas Seguras" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://www.atu.gob.pe" target="_blank" rel="noopener" title="Más detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="POS biométrico Caja Sullana">
+              <div class="portfolio-info">
+                <h4>POS biométrico Caja Sullana</h4>
+                <p>Dispositivo portátil con autenticación dactilar para entregar microcréditos en zonas rurales.</p>
+                <a href="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=1200&q=80" title="POS biométrico Caja Sullana" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://www.cajasullana.pe" target="_blank" rel="noopener" title="Más detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Identidad AgroRural">
+              <div class="portfolio-info">
+                <h4>Identidad AgroRural</h4>
+                <p>Rebranding del programa del MIDAGRI para posicionar servicios técnicos en la sierra central.</p>
+                <a href="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" title="Identidad AgroRural" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://www.agrorural.gob.pe" target="_blank" rel="noopener" title="Más detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Paciente San Pablo">
+              <div class="portfolio-info">
+                <h4>Paciente San Pablo</h4>
+                <p>App de telemedicina y seguimiento clínico para la red de clínicas San Pablo en Lima y provincias.</p>
+                <a href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" title="Paciente San Pablo" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://www.clinicasanpablo.com.pe" target="_blank" rel="noopener" title="Más detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Panel IoT Andes Energy">
+              <div class="portfolio-info">
+                <h4>Panel IoT Andes Energy</h4>
+                <p>Plataforma de monitoreo para granjas solares de Moquegua con tableros en tiempo real.</p>
+                <a href="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1200&q=80" title="Panel IoT Andes Energy" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://www.engie.com.pe/noticias/andes-solar" target="_blank" rel="noopener" title="Más detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Marca CITEcafé VRAEM">
+              <div class="portfolio-info">
+                <h4>Marca CITEcafé VRAEM</h4>
+                <p>Identidad y empaque para los productores cafetaleros del VRAEM orientados a exportación.</p>
+                <a href="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80" title="Marca CITEcafé VRAEM" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                <a href="https://www.midagri.gob.pe/portal/cite-cafe" target="_blank" rel="noopener" title="Más detalles" class="details-link"><i class="bi bi-link-45deg"></i></a>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4 align-items-center justify-content-between">
+
+          <div class="col-lg-5">
+            <img src="assets/img/stats-img.jpg" alt="" class="img-fluid">
+          </div>
+
+          <div class="col-lg-6">
+
+            <h3 class="fw-bold fs-2 mb-3">Resultados medibles con foco en el negocio</h3>
+            <p>
+              Nos involucramos desde la estrategia hasta la operación continua. Cada iniciativa tiene métricas compartidas y tableros en tiempo real para que tus stakeholders conozcan el avance técnico y financiero.
+            </p>
+
+            <div class="row gy-4">
+
+              <div class="col-lg-6">
+                <div class="stats-item d-flex">
+                  <i class="bi bi-emoji-smile flex-shrink-0"></i>
+                  <div>
+                    <span data-purecounter-start="0" data-purecounter-end="48" data-purecounter-duration="1" class="purecounter"></span>
+                    <p><strong>Transformaciones cloud</strong> <span>en banca, seguros, retail y sector público.</span></p>
+                  </div>
+                </div>
+              </div><!-- End Stats Item -->
+
+              <div class="col-lg-6">
+                <div class="stats-item d-flex">
+                  <i class="bi bi-journal-richtext flex-shrink-0"></i>
+                  <div>
+                    <span data-purecounter-start="0" data-purecounter-end="120" data-purecounter-duration="1" class="purecounter"></span>
+                    <p><strong>Workloads modernizados</strong> <span>entre data warehouses, core transaccionales y apps móviles.</span></p>
+                  </div>
+                </div>
+              </div><!-- End Stats Item -->
+
+              <div class="col-lg-6">
+                <div class="stats-item d-flex">
+                  <i class="bi bi-headset flex-shrink-0"></i>
+                  <div>
+                    <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
+                    <p><strong>% de ahorro promedio</strong> <span>tras implementar programas FinOps.</span></p>
+                  </div>
+                </div>
+              </div><!-- End Stats Item -->
+
+              <div class="col-lg-6">
+                <div class="stats-item d-flex">
+                  <i class="bi bi-people flex-shrink-0"></i>
+                  <div>
+                    <span data-purecounter-start="0" data-purecounter-end="98" data-purecounter-duration="1" class="purecounter"></span>
+                    <p><strong>NPS de servicio</strong> <span>valorado por nuestros clientes ejecutivos.</span></p>
+                  </div>
+                </div>
+              </div><!-- End Stats Item -->
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Stats Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section dark-background">
+
+      <img src="assets/img/testimonials-bg.jpg" class="testimonials-bg" alt="">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper" data-swiper-config='{
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }'>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="María José Álvarez">
+                <h3>María José Álvarez</h3>
+                <h4>VP Tecnología · Interbank</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Migramos 120 servicios a la nube y desplegamos observabilidad end-to-end. Ahora liberamos productos digitales dos veces más rápido.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="Liliana Cárdenas">
+                <h3>Liliana Cárdenas</h3>
+                <h4>CDO · Banco de Crédito BCP</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>ALFERNZ nos acompañó en la construcción del data lake regulado que hoy soporta nuestras iniciativas de IA generativa.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="Renato Bustamante">
+                <h3>Renato Bustamante</h3>
+                <h4>CIO · Alicorp</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Con su ayuda modernizamos nuestra plataforma de supply chain en AWS, logrando visibilidad en tiempo real para más de 40 plantas.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="Valeria Quiroz">
+                <h3>Valeria Quiroz</h3>
+                <h4>Gerente de TI · LATAM Airlines Perú</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Automatizamos la plataforma de reservas locales con pipelines CI/CD multi-cloud y un esquema FinOps que redujo 28% el gasto.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="Carlos Medina">
+                <h3>Carlos Medina</h3>
+                <h4>VP Infraestructura · Credicorp</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>Implementamos un programa Zero Trust y un centro de excelencia de contenedores que hoy es referencia dentro del holding.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Equipo</h2>
+        <p>Nuestro Equipo</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="assets/img/team/team-1.jpg" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Alexis Alfaro</h4>
+                <span>Chief Executive Officer</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="assets/img/team/team-4.jpg" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Kimberly Fernandez</h4>
+                <span>Product Manager</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="assets/img/team/team-3.jpg" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Raúl Fernandez</h4>
+                <span>CTO</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="400">
+            <div class="team-member">
+              <div class="member-img">
+                <img src="assets/img/team/team-2.jpg" class="img-fluid" alt="">
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+              <div class="member-info">
+                <h4>Zharik Estrella</h4>
+                <span>Accountant</span>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Team Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contacto</h2>
+        <p>Contactanos</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="mb-4" data-aos="fade-up" data-aos-delay="200">
+          <iframe style="border:0; width: 100%; height: 270px;" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d623.0802529463559!2d-77.1354645686848!3d-11.822929060070559!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2spe!4v1756502978640!5m2!1ses!2spe" frameborder="0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div><!-- End Google Maps -->
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Dirección</h3>
+                <p>AAHH. Las Lomas Mz E1 Lote 02</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Llámanos</h3>
+                <p>+51974221535</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Escríbenos</h3>
+                <p>jaimealfarosalazar@gmail.com</p>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+
+          <div class="col-lg-8">
+            <form class="php-email-form" [formGroup]="contactForm" (ngSubmit)="submitContact()" novalidate data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" formControlName="name" class="form-control" placeholder="Tu Nombre" [ngClass]="{'is-invalid': isContactControlInvalid('name')}">
+                  <div class="invalid-feedback d-block" *ngIf="isContactControlInvalid('name')">Ingresa tu nombre.</div>
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" formControlName="email" class="form-control" placeholder="Tu Correo" [ngClass]="{'is-invalid': isContactControlInvalid('email')}">
+                  <div class="invalid-feedback d-block" *ngIf="isContactControlInvalid('email')">Ingresa un correo válido.</div>
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" formControlName="subject" class="form-control" placeholder="Asunto" [ngClass]="{'is-invalid': isContactControlInvalid('subject')}">
+                  <div class="invalid-feedback d-block" *ngIf="isContactControlInvalid('subject')">Describe el motivo de tu mensaje.</div>
+                </div>
+
+                <div class="col-md-12">
+                  <textarea formControlName="message" class="form-control" rows="6" placeholder="Mensaje" [ngClass]="{'is-invalid': isContactControlInvalid('message')}"></textarea>
+                  <div class="invalid-feedback d-block" *ngIf="isContactControlInvalid('message')">Tu mensaje debe tener al menos 10 caracteres.</div>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading" [class.d-block]="contactState === 'loading'">Cargando</div>
+                  <div class="error-message" [class.d-block]="contactState === 'error'">{{ contactMessage }}</div>
+                  <div class="sent-message" [class.d-block]="contactState === 'success'">{{ contactMessage || 'Tu mensaje fue enviado. Muchas Gracias!' }}</div>
+
+                  <button type="submit" [disabled]="contactState === 'loading'">Enviar Mensaje</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="footer-top">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 footer-about">
+            <a href="/" class="logo d-flex align-items-center">
+              <span class="logo-mark">
+                <img src="assets/img/logos/Logo1.png" alt="ALFERNZ logo">
+              </span>
+              <span class="logo-copy">
+                <strong>ALFERNZ</strong>
+                <small>Estrategia en la nube</small>
+              </span>
+            </a>
+            <div class="footer-contact pt-3">
+              <p>AAHH. Las Lomas Mz E1 Lote 02</p>
+              <p>Ventanilla, CL 15125</p>
+              <p class="mt-3"><strong>Teléfono:</strong> <span>+51974221535</span></p>
+              <p><strong>Correo:</strong> <span>jaimealfarosalazar@gmail.com</span></p>
+            </div>
+            <div class="social-links d-flex mt-4">
+              <a href=""><i class="bi bi-twitter-x"></i></a>
+              <a href=""><i class="bi bi-facebook"></i></a>
+              <a href=""><i class="bi bi-instagram"></i></a>
+              <a href=""><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Enlaces útiles</h4>
+            <ul>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Inicio</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Acerca de</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Servicios</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Terminos de Servicios</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Política de Privacidad</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Nuestros Servicios</h4>
+            <ul>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Web Design</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Web Development</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Product Management</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Marketing</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#"> Graphic Design</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-12 footer-newsletter">
+            <h4>Nuestro boletín</h4>
+            <p>Suscríbete y recibe las últimas novedades sobre nuestros servicios y productos.</p>
+            <form class="php-email-form" [formGroup]="newsletterForm" (ngSubmit)="submitNewsletter()" novalidate>
+              <div class="newsletter-form">
+                <input type="email" formControlName="email" name="email" placeholder="Tu correo electrónico" [ngClass]="{'is-invalid': isNewsletterControlInvalid()}">
+                <input type="submit" value="Suscribirme" [disabled]="newsletterState === 'loading'">
+              </div>
+              <div class="invalid-feedback d-block" *ngIf="isNewsletterControlInvalid()">Ingresa un correo válido.</div>
+              <div class="loading" [class.d-block]="newsletterState === 'loading'">Cargando</div>
+              <div class="error-message" [class.d-block]="newsletterState === 'error'">{{ newsletterMessage }}</div>
+              <div class="sent-message" [class.d-block]="newsletterState === 'success'">{{ newsletterMessage || 'Tu solicitud de suscripción fue enviada. ¡Gracias!' }}</div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <div class="container text-center">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">ALFERNZ</strong> <span>All Rights Reserved</span></p>
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+          Designed by <a href="#">ALFERNZ</a> Distributed by <a href="#">ALFERNZ</a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader" data-timeout="500"></div>
+}@else {
+<header id="header" class="header d-flex align-items-center fixed-top">
+  <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+    <a href="/" class="logo d-flex align-items-center me-auto me-lg-0">
+      <span class="logo-mark">
+        <img src="assets/img/logos/Logo1.png" alt="ALFERNZ logo">
+      </span>
+      <span class="logo-copy">
+        <strong>ALFERNZ</strong>
+        <small>Cloud strategy</small>
+      </span>
+    </a>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active">Home<br></a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li class="dropdown"><a href="#"><span> <main>Menu</main></span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+          <ul>
+            <li><a href="#">Menu 1</a></li>
+            <li class="dropdown"><a href="#"><span>Options</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="#">Option 1</a></li>
+                <li><a href="#">Option 2</a></li>
+                <li><a href="#">Option 3</a></li>
+                <li><a href="#">Option 4</a></li>
+                <li><a href="#">Option 5</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Menu 2</a></li>
+            <li><a href="#">Menu 3</a></li>
+            <li><a href="#">Menu 4</a></li>
+          </ul>
+        </li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+
+    <div class="language-switch">
+      <button type="button" [class.active]="language() === 'es'" (click)="setLanguage('es')">ES</button>
+      <span>/</span>
+      <button type="button" [class.active]="language() === 'en'" (click)="setLanguage('en')">EN</button>
+    </div>
+
+    <a class="btn-getstarted" href="#about">Get started</a>
+
+  </div>
+</header>
+
+<main class="main">
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero section dark-background">
+
+    <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in">
+
+    <div class="container">
+
+      <div class="row justify-content-center text-center" data-aos="fade-up" data-aos-delay="100">
+        <div class="col-xl-8 col-lg-9">
+          <p class="text-uppercase small mb-2 fw-semibold text-white-50">ALFERNZ · Cloud strategy</p>
+          <h2>Intelligent cloud architecture for high-growth companies<span>.</span></h2>
+          <p>We design cloud adoption paths that blend governance, observability, and FinOps automation. Our teams orchestrate AWS, Azure, and Google Cloud so IT delivers measurable value in weeks.</p>
+          <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-4">
+            <a class="btn btn-primary px-4" href="#contact">Book a call</a>
+            <a class="btn btn-outline-light px-4" href="#services">See services</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="row gy-4 mt-5 justify-content-center" data-aos="fade-up" data-aos-delay="200">
+        <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="icon-box">
+            <i class="bi bi-binoculars"></i>
+            <h3><a href="">Assessment &amp; Roadmap</a></h3>
+            <p class="mb-0">Technical and financial assessment in two weeks to prioritize quick wins.</p>
+          </div>
+        </div>
+        <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="icon-box">
+            <i class="bi bi-bullseye"></i>
+            <h3><a href="">Guided migration</a></h3>
+            <p class="mb-0">Migration factory with landing zones and automated CI/CD.</p>
+          </div>
+        </div>
+        <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="500">
+          <div class="icon-box">
+            <i class="bi bi-fullscreen-exit"></i>
+            <h3><a href="">Architecture &amp; Optimization</a></h3>
+            <p class="mb-0">Resilient blueprints, unified observability, and FinOps practices.</p>
+          </div>
+        </div>
+        <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="600">
+          <div class="icon-box">
+            <i class="bi bi-card-list"></i>
+            <h3><a href="">Security &amp; Compliance</a></h3>
+            <p class="mb-0">Zero Trust, posture management, and regulatory alignment.</p>
+          </div>
+        </div>
+        <div class="col-xl-2 col-md-4" data-aos="fade-up" data-aos-delay="700">
+          <div class="icon-box">
+            <i class="bi bi-gem"></i>
+            <h3><a href="">Continuous operation</a></h3>
+            <p class="mb-0">24/7 SRE, cost improvements, and on-demand expert squads.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section><!-- /Hero Section -->
+
+  <!-- About Section -->
+  <section id="about" class="about section">
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>About</h2>
+        <p>About ALFERNZ</p>
+      </div><!-- End Section Title -->
+      <div class="row gy-4">
+        <div class="col-lg-6 order-1 order-lg-2">
+          <img src="assets/img/about.jpg" class="img-fluid" alt="">
+        </div>
+        <div class="col-lg-6 order-2 order-lg-1 content">
+          <p class="fst-italic">
+            We combine strategy, engineering, and change management so teams embrace the cloud with confidence. Our architects create multi-cloud foundations, automate critical platform deployments, and transfer knowledge so your operation is ready from day one.
+          </p>
+          <ul class="list-unstyled">
+            <li><i class="bi bi-check2-all"></i> <span><b>Our mission:</b><br>Enable agile business models through secure, observable, and measurable cloud platforms.</span></li>
+            <li><i class="bi bi-check2-all"></i> <span><b>Our vision:</b><br>Become the go-to partner for Latin American organizations scaling digitally without improvisation.</span></li>
+            <li>
+              <i class="bi bi-check2-all"></i>
+              <span><b>Why ALFERNZ?</b><br>
+                <ul class="ps-3">
+                    <li><i class="bi bi-cloud-check"></i>10+ years leading migration and modernization programs across banking, insurance, retail, and the public sector.</li>
+                    <li><i class="bi bi-cloud-check"></i>Official certifications in AWS, Azure, and GCP plus alliances with Datadog, HashiCorp, and MongoDB.</li>
+                    <li><i class="bi bi-cloud-check"></i>Co-created work models: executive workshops, hybrid squads, and centers of excellence.</li>
+                    <li><i class="bi bi-cloud-check"></i>Full-service approach: discovery, design, implementation, SRE operations, and FinOps optimization.</li>
+                </ul>
+              </span>
+            </li>
+            <li><i class="bi bi-check2-all"></i> <span><b>Proven impact:</b><br>99.95% availability, up to 32% operating cost reduction, and over 2.5M end users served by platforms we run.</span></li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+  </section><!-- /About Section -->
+
+  <!-- Clients Section -->
+  <section id="clients" class="clients section">
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+      <div class="swiper init-swiper" data-swiper-config='{
+            "loop": true,
+            "speed": 600,
+            "autoplay": {
+              "delay": 5000
+            },
+            "slidesPerView": "auto",
+            "pagination": {
+              "el": ".swiper-pagination",
+              "type": "bullets",
+              "clickable": true
+            },
+            "breakpoints": {
+              "320": {
+                "slidesPerView": 2,
+                "spaceBetween": 40
+              },
+              "480": {
+                "slidesPerView": 3,
+                "spaceBetween": 60
+              },
+              "640": {
+                "slidesPerView": 4,
+                "spaceBetween": 80
+              },
+              "992": {
+                "slidesPerView": 6,
+                "spaceBetween": 120
+              }
+            }
+          }'>
+        <div class="swiper-wrapper align-items-center">
+          <div class="swiper-slide"><img src="assets/img/clients/client-1.png" class="img-fluid" alt=""></div>
+          <div class="swiper-slide"><img src="assets/img/clients/client-2.png" class="img-fluid" alt=""></div>
+          <div class="swiper-slide"><img src="assets/img/clients/client-3.png" class="img-fluid" alt=""></div>
+          <div class="swiper-slide"><img src="assets/img/clients/client-4.png" class="img-fluid" alt=""></div>
+          <div class="swiper-slide"><img src="assets/img/clients/client-5.png" class="img-fluid" alt=""></div>
+          <div class="swiper-slide"><img src="assets/img/clients/client-6.png" class="img-fluid" alt=""></div>
+          <div class="swiper-slide"><img src="assets/img/clients/client-7.png" class="img-fluid" alt=""></div>
+          <div class="swiper-slide"><img src="assets/img/clients/client-8.png" class="img-fluid" alt=""></div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+    </div>
+
+  </section><!-- /Clients Section -->
+
+  <!-- Features Section -->
+  <section id="features" class="features section">
+
+    <div class="container">
+
+      <div class="row gy-4">
+        <div class="features-image col-lg-6" data-aos="fade-up" data-aos-delay="100"><img src="assets/img/features-bg.jpg" alt=""></div>
+        <div class="col-lg-6">
+
+          <div class="features-item d-flex ps-0 ps-lg-3 pt-4 pt-lg-0" data-aos="fade-up" data-aos-delay="200">
+            <i class="bi bi-diagram-3 flex-shrink-0"></i>
+            <div>
+              <h4>Audit-ready landing zones</h4>
+              <p>We build multi-account foundations with policies, networks, and shared services codified in Terraform to accelerate every deployment.</p>
+            </div>
+          </div><!-- End Features Item-->
+
+          <div class="features-item d-flex mt-5 ps-0 ps-lg-3" data-aos="fade-up" data-aos-delay="300">
+            <i class="bi bi-graph-up-arrow flex-shrink-0"></i>
+            <div>
+              <h4>FinOps &amp; observability from day one</h4>
+              <p>Dashboards, deviation alerts, and tagging/chargeback practices keep your investment under control.</p>
+            </div>
+          </div><!-- End Features Item-->
+
+          <div class="features-item d-flex mt-5 ps-0 ps-lg-3" data-aos="fade-up" data-aos-delay="400">
+            <i class="bi bi-shield-check flex-shrink-0"></i>
+            <div>
+              <h4>Continuous governance &amp; security</h4>
+              <p>Automated guardrails, architecture reviews, and incident drills aligned with PCI DSS, HIPAA, ISO 27001, and local regulators.</p>
+            </div>
+          </div><!-- End Features Item-->
+
+          <div class="features-item d-flex mt-5 ps-0 ps-lg-3" data-aos="fade-up" data-aos-delay="500">
+            <i class="bi bi-people flex-shrink-0"></i>
+            <div>
+              <h4>People-centered adoption</h4>
+              <p>Hands-on enablement, playbooks, and change management so your team masters operations in under 90 days.</p>
+            </div>
+          </div><!-- End Features Item-->
+
+        </div>
+      </div>
+
+    </div>
+
+  </section><!-- /Features Section -->
+
+  <!-- Services Section -->
+  <section id="services" class="services section">
+
+    <!-- Section Title -->
+    <div class="container section-title" data-aos="fade-up">
+      <h2>Services</h2>
+      <p>End-to-end solutions to plan, build, and operate your cloud platform.</p>
+    </div><!-- End Section Title -->
+
+    <div class="container">
+
+      <div class="row gy-4">
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-item position-relative">
+            <div class="icon">
+              <i class="bi bi-bezier2"></i>
+            </div>
+            <h3>Architecture &amp; Cloud Roadmap</h3>
+            <p>Workshops with business and IT teams to define use cases, dependencies, and a prioritized adoption plan.</p>
+          </div>
+        </div><!-- End Service Item -->
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-item position-relative">
+            <div class="icon">
+              <i class="bi bi-cloud-arrow-up"></i>
+            </div>
+            <h3>Migration &amp; Modernization</h3>
+            <p>Assess workloads, automate IaC pipelines, and execute lift &amp; shift, refactor, or container strategies.</p>
+          </div>
+        </div><!-- End Service Item -->
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-item position-relative">
+            <div class="icon">
+              <i class="bi bi-headset"></i>
+            </div>
+            <h3>Cloud Ops 24/7</h3>
+            <p>Managed operations with SRE squads, unified monitoring, automated runbooks, and minute-level incident response.</p>
+          </div>
+        </div><!-- End Service Item -->
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-item position-relative">
+            <div class="icon">
+              <i class="bi bi-diagram-3"></i>
+            </div>
+            <h3>Data &amp; AI Platforms</h3>
+            <p>Data lakes, meshes, and feature stores ready for advanced analytics, ML models, and MLOps automation.</p>
+          </div>
+        </div><!-- End Service Item -->
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+          <div class="service-item position-relative">
+            <div class="icon">
+              <i class="bi bi-cash-coin"></i>
+            </div>
+            <h3>FinOps &amp; Cost Management</h3>
+            <p>Financial governance, RI/Savings Plans commitments, automated optimization, and training for finance teams.</p>
+          </div>
+        </div><!-- End Service Item -->
+
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+          <div class="service-item position-relative">
+            <div class="icon">
+              <i class="bi bi-shield-lock"></i>
+            </div>
+            <h3>Security &amp; Compliance</h3>
+            <p>Posture assessments, automated controls, threat response, and audit support.</p>
+          </div>
+        </div><!-- End Service Item -->
+
+      </div>
+
+    </div>
+
+  </section><!-- /Services Section -->
+
+  <!-- Call To Action Section -->
+  <section id="call-to-action" class="call-to-action section dark-background">
+
+    <img src="assets/img/cta-bg.jpg" alt="">
+
+    <div class="container">
+      <div class="row justify-content-center" data-aos="zoom-in" data-aos-delay="100">
+        <div class="col-xl-10">
+          <div class="text-center">
+            <h3>Book a free Cloud Discovery</h3>
+            <p>In 45 minutes we review your current platform, identify technology gaps, and share a playbook with recommended next steps.</p>
+            <a class="cta-btn" href="#contact">Talk to an expert</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section><!-- /Call To Action Section -->
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio section">
+
+    <!-- Section Title -->
+    <div class="container section-title" data-aos="fade-up">
+      <h2>Portfolio</h2>
+      <p>Real cases of modernization, automation, and digital experiences built with our clients.</p>
+    </div><!-- End Section Title -->
+
+    <div class="container">
+
+      <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+        <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+          <li data-filter="*" class="filter-active">All</li>
+          <li data-filter=".filter-app">Apps</li>
+          <li data-filter=".filter-product">Products</li>
+          <li data-filter=".filter-branding">Branding</li>
+        </ul><!-- End Portfolio Filters -->
+
+        <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Miraflores Digital Neighbor">
+            <div class="portfolio-info">
+              <h4>Miraflores Digital Neighbor</h4>
+              <p>Citizen app to schedule waste pickup, pay local taxes, and receive municipal alerts.</p>
+              <a href="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80" title="Miraflores Digital Neighbor" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="https://www.miraflores.gob.pe/vecino-digital" target="_blank" rel="noopener" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="SUNAT Express Kiosks">
+            <div class="portfolio-info">
+              <h4>SUNAT Express Kiosks</h4>
+              <p>Self-service terminals issuing tax IDs and certificates inside traditional markets across Lima.</p>
+              <a href="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" title="SUNAT Express Kiosks" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="https://www.gob.pe/sunat" target="_blank" rel="noopener" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Cusco 365 Brand">
+            <div class="portfolio-info">
+              <h4>Cusco 365 Brand</h4>
+              <p>Visual system for the Regional Tourism Office encouraging year-round visits.</p>
+              <a href="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" title="Cusco 365 Brand" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="https://www.peru.travel/en/destinations/cusco" target="_blank" rel="noopener" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+            <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="ATU Safe Routes">
+            <div class="portfolio-info">
+              <h4>ATU Safe Routes</h4>
+              <p>Passenger app showing occupancy, integrated routes, and contactless payments for Lima’s buses.</p>
+              <a href="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1200&q=80" title="ATU Safe Routes" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="https://www.atu.gob.pe" target="_blank" rel="noopener" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+            <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Caja Sullana Biometric POS">
+            <div class="portfolio-info">
+              <h4>Caja Sullana Biometric POS</h4>
+              <p>Portable device with fingerprint verification to disburse microloans in rural communities.</p>
+              <a href="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=1200&q=80" title="Caja Sullana Biometric POS" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="https://www.cajasullana.pe" target="_blank" rel="noopener" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="AgroRural Identity">
+            <div class="portfolio-info">
+              <h4>AgroRural Identity</h4>
+              <p>Rebranding program for the Ministry of Agriculture to elevate technical services in the Andes.</p>
+              <a href="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" title="AgroRural Identity" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="https://www.agrorural.gob.pe" target="_blank" rel="noopener" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="San Pablo Patient">
+            <div class="portfolio-info">
+              <h4>San Pablo Patient</h4>
+              <p>Telemedicine and clinical follow-up app for the San Pablo hospital network.</p>
+              <a href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" title="San Pablo Patient" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="https://www.clinicasanpablo.com.pe" target="_blank" rel="noopener" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+            <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="Andes Energy IoT Panel">
+            <div class="portfolio-info">
+              <h4>Andes Energy IoT Panel</h4>
+              <p>Real-time monitoring dashboards for hybrid solar plants in Moquegua.</p>
+              <a href="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1200&q=80" title="Andes Energy IoT Panel" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="https://www.engie.com.pe/noticias/andes-solar" target="_blank" rel="noopener" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+          <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" class="img-fluid" alt="CITEcafé VRAEM Brand">
+            <div class="portfolio-info">
+              <h4>CITEcafé VRAEM Brand</h4>
+              <p>Packaging and narrative for coffee growers in the VRAEM region ready for export.</p>
+              <a href="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80" title="CITEcafé VRAEM Brand" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+              <a href="https://www.midagri.gob.pe/portal/cite-cafe" target="_blank" rel="noopener" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+            </div>
+          </div><!-- End Portfolio Item -->
+
+        </div><!-- End Portfolio Container -->
+
+      </div>
+
+    </div>
+
+  </section><!-- /Portfolio Section -->
+
+  <!-- Stats Section -->
+  <section id="stats" class="stats section">
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+      <div class="row gy-4 align-items-center justify-content-between">
+
+        <div class="col-lg-5">
+          <img src="assets/img/stats-img.jpg" alt="" class="img-fluid">
+        </div>
+
+        <div class="col-lg-6">
+
+          <h3 class="fw-bold fs-2 mb-3">Measurable outcomes with business focus</h3>
+          <p>
+            We stay engaged from strategy to steady-state operations. Every initiative includes shared KPIs and real-time dashboards so stakeholders track technical and financial progress.
+          </p>
+
+          <div class="row gy-4">
+
+            <div class="col-lg-6">
+              <div class="stats-item d-flex">
+                <i class="bi bi-emoji-smile flex-shrink-0"></i>
+                <div>
+                  <span data-purecounter-start="0" data-purecounter-end="48" data-purecounter-duration="1" class="purecounter"></span>
+                  <p><strong>Cloud transformations</strong> <span>across banking, insurance, retail, and government.</span></p>
+                </div>
+              </div>
+            </div><!-- End Stats Item -->
+
+            <div class="col-lg-6">
+              <div class="stats-item d-flex">
+                <i class="bi bi-journal-richtext flex-shrink-0"></i>
+                <div>
+                  <span data-purecounter-start="0" data-purecounter-end="120" data-purecounter-duration="1" class="purecounter"></span>
+                  <p><strong>Modernized workloads</strong> <span>spanning data warehouses, transactional cores, and mobile apps.</span></p>
+                </div>
+              </div>
+            </div><!-- End Stats Item -->
+
+            <div class="col-lg-6">
+              <div class="stats-item d-flex">
+                <i class="bi bi-headset flex-shrink-0"></i>
+                <div>
+                  <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
+                  <p><strong>Average cost savings</strong> <span>after running FinOps programs.</span></p>
+                </div>
+              </div>
+            </div><!-- End Stats Item -->
+
+            <div class="col-lg-6">
+              <div class="stats-item d-flex">
+                <i class="bi bi-people flex-shrink-0"></i>
+                <div>
+                  <span data-purecounter-start="0" data-purecounter-end="98" data-purecounter-duration="1" class="purecounter"></span>
+                  <p><strong>Service NPS</strong> <span>ranked by executive sponsors.</span></p>
+                </div>
+              </div>
+            </div><!-- End Stats Item -->
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section><!-- /Stats Section -->
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials section dark-background">
+
+    <img src="assets/img/testimonials-bg.jpg" class="testimonials-bg" alt="">
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+      <div class="swiper init-swiper" data-swiper-config='{
+            "loop": true,
+            "speed": 600,
+            "autoplay": {
+              "delay": 5000
+            },
+            "slidesPerView": "auto",
+            "pagination": {
+              "el": ".swiper-pagination",
+              "type": "bullets",
+              "clickable": true
+            }
+          }'>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="María José Álvarez">
+                <h3>María José Álvarez</h3>
+                <h4>VP Technology · Interbank</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>We moved 120 services to the cloud and deployed end-to-end observability. Our digital teams now ship features twice as fast.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="Liliana Cárdenas">
+                <h3>Liliana Cárdenas</h3>
+                <h4>Chief Digital Officer · BCP</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>ALFERNZ co-built the regulated data lake that now powers our AI initiatives across the bank.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="Renato Bustamante">
+                <h3>Renato Bustamante</h3>
+                <h4>CIO · Alicorp</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>We modernized our supply chain platform on AWS and gained real-time visibility across more than 40 plants.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="Valeria Quiroz">
+                <h3>Valeria Quiroz</h3>
+                <h4>IT Director · LATAM Airlines Peru</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>We automated the local booking platform with multi-cloud CI/CD pipelines and a FinOps program that cut spend by 28%.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" class="testimonial-img" alt="Carlos Medina">
+                <h3>Carlos Medina</h3>
+                <h4>VP Infrastructure · Credicorp</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>They helped us establish a Zero Trust roadmap and a container center of excellence that became the standard for the holding.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+    </div>
+
+  </section><!-- /Testimonials Section -->
+
+  <!-- Team Section -->
+  <section id="team" class="team section">
+
+    <!-- Section Title -->
+    <div class="container section-title" data-aos="fade-up">
+      <h2>Team</h2>
+      <p>Our team</p>
+    </div><!-- End Section Title -->
+
+    <div class="container">
+
+      <div class="row gy-4">
+
+        <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+          <div class="team-member">
+            <div class="member-img">
+              <img src="assets/img/team/team-1.jpg" class="img-fluid" alt="">
+              <div class="social">
+                <a href=""><i class="bi bi-twitter-x"></i></a>
+                <a href=""><i class="bi bi-facebook"></i></a>
+                <a href=""><i class="bi bi-instagram"></i></a>
+                <a href=""><i class="bi bi-linkedin"></i></a>
+              </div>
+            </div>
+            <div class="member-info">
+              <h4>Alexis Alfaro</h4>
+              <span>Chief Executive Officer</span>
+            </div>
+          </div>
+        </div><!-- End Team Member -->
+
+        <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+          <div class="team-member">
+            <div class="member-img">
+              <img src="assets/img/team/team-4.jpg" class="img-fluid" alt="">
+              <div class="social">
+                <a href=""><i class="bi bi-twitter-x"></i></a>
+                <a href=""><i class="bi bi-facebook"></i></a>
+                <a href=""><i class="bi bi-instagram"></i></a>
+                <a href=""><i class="bi bi-linkedin"></i></a>
+              </div>
+            </div>
+            <div class="member-info">
+              <h4>Kimberly Fernandez</h4>
+              <span>Product Manager</span>
+            </div>
+          </div>
+        </div><!-- End Team Member -->
+
+        <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+          <div class="team-member">
+            <div class="member-img">
+              <img src="assets/img/team/team-3.jpg" class="img-fluid" alt="">
+              <div class="social">
+                <a href=""><i class="bi bi-twitter-x"></i></a>
+                <a href=""><i class="bi bi-facebook"></i></a>
+                <a href=""><i class="bi bi-instagram"></i></a>
+                <a href=""><i class="bi bi-linkedin"></i></a>
+              </div>
+            </div>
+            <div class="member-info">
+              <h4>Raúl Fernandez</h4>
+              <span>Chief Technology Officer</span>
+            </div>
+          </div>
+        </div><!-- End Team Member -->
+
+        <div class="col-lg-3 col-md-6 d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="400">
+          <div class="team-member">
+            <div class="member-img">
+              <img src="assets/img/team/team-2.jpg" class="img-fluid" alt="">
+              <div class="social">
+                <a href=""><i class="bi bi-twitter-x"></i></a>
+                <a href=""><i class="bi bi-facebook"></i></a>
+                <a href=""><i class="bi bi-instagram"></i></a>
+                <a href=""><i class="bi bi-linkedin"></i></a>
+              </div>
+            </div>
+            <div class="member-info">
+              <h4>Zharik Estrella</h4>
+              <span>Finance Lead</span>
+            </div>
+          </div>
+        </div><!-- End Team Member -->
+
+      </div>
+
+    </div>
+
+  </section><!-- /Team Section -->
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section">
+
+    <!-- Section Title -->
+    <div class="container section-title" data-aos="fade-up">
+      <h2>Contact</h2>
+      <p>Get in touch</p>
+    </div><!-- End Section Title -->
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+      <div class="mb-4" data-aos="fade-up" data-aos-delay="200">
+        <iframe style="border:0; width: 100%; height: 270px;" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d623.0802529463559!2d-77.1354645686848!3d-11.822929060070559!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2spe!4v1756502978640!5m2!1ses!2spe" frameborder="0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div><!-- End Google Maps -->
+
+      <div class="row gy-4">
+
+        <div class="col-lg-4">
+          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+            <i class="bi bi-geo-alt flex-shrink-0"></i>
+            <div>
+              <h3>Address</h3>
+              <p>AAHH. Las Lomas Mz E1 Lote 02</p>
+              <p>Ventanilla, CL 15125</p>
+            </div>
+          </div><!-- End Info Item -->
+
+          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+            <i class="bi bi-telephone flex-shrink-0"></i>
+            <div>
+              <h3>Call us</h3>
+              <p>+51974221535</p>
+            </div>
+          </div><!-- End Info Item -->
+
+          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+            <i class="bi bi-envelope flex-shrink-0"></i>
+            <div>
+              <h3>Email us</h3>
+              <p>jaimealfarosalazar@gmail.com</p>
+            </div>
+          </div><!-- End Info Item -->
+
+        </div>
+
+        <div class="col-lg-8">
+          <form class="php-email-form" [formGroup]="contactForm" (ngSubmit)="submitContact()" novalidate data-aos="fade-up" data-aos-delay="200">
+            <div class="row gy-4">
+
+              <div class="col-md-6">
+                <input type="text" formControlName="name" class="form-control" placeholder="Your Name" [ngClass]="{'is-invalid': isContactControlInvalid('name')}">
+                <div class="invalid-feedback d-block" *ngIf="isContactControlInvalid('name')">Please enter your name.</div>
+              </div>
+
+              <div class="col-md-6 ">
+                <input type="email" formControlName="email" class="form-control" placeholder="Your Email" [ngClass]="{'is-invalid': isContactControlInvalid('email')}">
+                <div class="invalid-feedback d-block" *ngIf="isContactControlInvalid('email')">Please enter a valid email.</div>
+              </div>
+
+              <div class="col-md-12">
+                <input type="text" formControlName="subject" class="form-control" placeholder="Subject" [ngClass]="{'is-invalid': isContactControlInvalid('subject')}">
+                <div class="invalid-feedback d-block" *ngIf="isContactControlInvalid('subject')">Tell us the purpose of your message.</div>
+              </div>
+
+              <div class="col-md-12">
+                <textarea formControlName="message" class="form-control" rows="6" placeholder="Message" [ngClass]="{'is-invalid': isContactControlInvalid('message')}"></textarea>
+                <div class="invalid-feedback d-block" *ngIf="isContactControlInvalid('message')">Please write at least 10 characters.</div>
+              </div>
+
+              <div class="col-md-12 text-center">
+                <div class="loading" [class.d-block]="contactState === 'loading'">Loading</div>
+                <div class="error-message" [class.d-block]="contactState === 'error'">{{ contactMessage }}</div>
+                <div class="sent-message" [class.d-block]="contactState === 'success'">{{ contactMessage || 'Your message was sent. Thank you!' }}</div>
+
+                <button type="submit" [disabled]="contactState === 'loading'">Send Message</button>
+              </div>
+
+            </div>
+          </form>
+        </div><!-- End Contact Form -->
+
+      </div>
+
+    </div>
+
+  </section><!-- /Contact Section -->
+
+</main>
+
+<footer id="footer" class="footer dark-background">
+
+  <div class="footer-top">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="/" class="logo d-flex align-items-center">
+            <span class="logo-mark">
+              <img src="assets/img/logos/Logo1.png" alt="ALFERNZ logo">
+            </span>
+            <span class="logo-copy">
+              <strong>ALFERNZ</strong>
+              <small>Cloud strategy</small>
+            </span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>AAHH. Las Lomas Mz E1 Lote 02</p>
+            <p>Ventanilla, CL 15125</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+51974221535</span></p>
+            <p><strong>Email:</strong> <span>jaimealfarosalazar@gmail.com</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#hero"> Home</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#about"> About</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#services"> Services</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#"> Terms of Service</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#"> Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="#services"> Cloud Architecture</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#services"> Modernization</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#services"> FinOps</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#services"> 24/7 Operations</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="#services"> Data Platforms</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-newsletter">
+          <h4>Our Newsletter</h4>
+          <p>Subscribe to get the latest news about our products and services.</p>
+          <form class="php-email-form" [formGroup]="newsletterForm" (ngSubmit)="submitNewsletter()" novalidate>
+            <div class="newsletter-form">
+              <input type="email" formControlName="email" name="email" placeholder="Your email" [ngClass]="{'is-invalid': isNewsletterControlInvalid()}">
+              <input type="submit" value="Subscribe" [disabled]="newsletterState === 'loading'">
+            </div>
+            <div class="invalid-feedback d-block" *ngIf="isNewsletterControlInvalid()">Enter a valid email.</div>
+            <div class="loading" [class.d-block]="newsletterState === 'loading'">Loading</div>
+            <div class="error-message" [class.d-block]="newsletterState === 'error'">{{ newsletterMessage }}</div>
+            <div class="sent-message" [class.d-block]="newsletterState === 'success'">{{ newsletterMessage || 'Your subscription request has been sent. Thank you!' }}</div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright">
+    <div class="container text-center">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">ALFERNZ</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        Designed by <a href="#">ALFERNZ</a> Distributed by <a href="#">ALFERNZ</a>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+<!-- Scroll Top -->
+<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+<!-- Preloader -->
+<div id="preloader" data-timeout="500"></div>
+}
